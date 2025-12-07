@@ -1,0 +1,14 @@
+# Claude Code instructions (private)
+CLAUDE.md
+
+# Build artifacts
+*.o
+*.lst
+*.bin
+*.sym
+
+# macOS
+.DS_Store
+
+# VS Code (optional - can be included if you want to share settings)
+# .vscode/
